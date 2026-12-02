@@ -6,6 +6,7 @@ on:
       - main
       - "release/**"
       - "!release/**-published"
+      - misc/dependabot-trial
 
 jobs:
   trigger_pipeline:
