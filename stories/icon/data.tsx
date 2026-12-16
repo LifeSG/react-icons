@@ -76,6 +76,7 @@ import {
     CircleIcon,
     ClearFormattingIcon,
     ClipboardClockIcon,
+    ClipboardIcon,
     ClockFillIcon,
     ClockIcon,
     ClockRotateLeftIcon,
@@ -387,6 +388,7 @@ export const ICONS: JSX.Element[] = [
     // Clear Formatting
     <ClearFormattingIcon key="ClearFormattingIcon" />,
     // Clipboard
+    <ClipboardIcon key="ClipboardIcon" />,
     <ClipboardClockIcon key="ClipboardClockIcon" />,
     // Clock
     <ClockIcon key="ClockIcon" />,

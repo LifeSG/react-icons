@@ -78,6 +78,7 @@ export * from "./circle-dot";
 export * from "./circle";
 export * from "./clear-formatting";
 export * from "./clipboard-clock";
+export * from "./clipboard";
 export * from "./clock-fill";
 export * from "./clock-rotate-left";
 export * from "./clock";
